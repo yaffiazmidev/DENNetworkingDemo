@@ -1,0 +1,16 @@
+//
+//  Debug.xcconfig
+//  DENNetworkingDemo
+//
+//  Configuration settings for Debug builds
+//
+
+// MARK: - API Configuration
+
+API_KEY = 524c1cb44f3108915ee3dd519f3e45bd
+API_BASE_URL = api.themoviedb.org
+API_IMAGE_BASE_URL = image.tmdb.org
+
+// MARK: - Build Settings
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
